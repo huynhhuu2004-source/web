@@ -1,0 +1,113 @@
+/* CART SPECIFIC STYLES */
+
+/* Empty State */
+.empty-cart-container {
+    padding: 4rem 1rem;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.empty-cart-icon {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+}
+
+.empty-cart-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+.empty-cart-desc {
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+/* Active Cart Table */
+.table-custom {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    border-radius: 12px;
+    overflow: hidden;
+    border: none;
+}
+
+.table-custom th {
+    background-color: #334155;
+    border-bottom: none;
+    padding: 1rem;
+    font-weight: 600;
+}
+
+.table-custom td {
+    border-bottom: 1px solid #334155;
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+.table-custom tr:last-child td {
+    border-bottom: none;
+}
+
+.cart-item-title {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.cart-item-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.btn-remove {
+    color: var(--text-secondary);
+    background: #334155;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.btn-remove:hover {
+    background-color: var(--danger);
+    color: white;
+}
+
+.checkout-summary {
+    background-color: var(--bg-card);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+/* Suggestion Section */
+.suggestion-section {
+    margin-top: 4rem;
+    border-top: 1px solid #334155;
+    padding-top: 3rem;
+}
+
+.suggestion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.suggestion-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.link-view-all {
+    color: var(--accent-blue);
+    font-weight: 600;
+}
